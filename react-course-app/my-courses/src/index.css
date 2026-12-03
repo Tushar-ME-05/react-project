@@ -1,0 +1,246 @@
+@import "tailwindcss";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #f3edff;
+    color: #2e1065;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    width: 100%;
+    background: linear-gradient(90deg, #3b0764, #6b21a8, #4c1d95);
+    padding: 22px;
+    text-align: center;
+    border-bottom: 2px solid #a855f7;
+    box-shadow: 0 5px 15px rgba(76, 29, 149, 0.3);
+}
+
+.navbar h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 1px;
+}
+
+/* MAIN CONTAINER */
+
+.main-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 20px;
+}
+
+/* HEADING */
+
+.heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.heading h1 {
+    display: inline-block;
+    font-size: 35px;
+    font-weight: 800;
+    color: #4c1d95;
+    padding: 12px 32px;
+    border: 2px solid #6b21a8;
+    border-radius: 12px;
+    box-shadow: 5px 5px 0px #a855f7;
+    background: #faf5ff;
+}
+
+.heading p {
+    color: #6b21a8;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+/* FILTER */
+
+.filter-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.filter-btn {
+    background: #ede9fe;
+    color: #581c87;
+    border: 1.5px solid #9333ea;
+    padding: 11px 23px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+    box-shadow: 3px 3px 0px #c084fc;
+}
+
+.filter-btn:hover {
+    background: #d8b4fe;
+    transform: translateY(-3px);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #7e22ce, #581c87);
+    color: white;
+    border-color: #3b0764;
+    box-shadow: 3px 3px 0px #3b0764;
+}
+
+/* CARDS CONTAINER */
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+/* COURSE CARD */
+
+.course-card {
+    background: linear-gradient(145deg, #ffffff, #ede9fe, #e9d5ff);
+    border: 2px solid #9333ea;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 5px 5px 0px #a855f7;
+    transition: all 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 8px 9px 0px #7e22ce;
+    border-color: #6b21a8;
+}
+
+/* IMAGE */
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 195px;
+    border-bottom: 2px solid #9333ea;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.course-card:hover .image-container img {
+    transform: scale(1.06);
+}
+
+/* LIKE BUTTON */
+
+.like-button {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #faf5ff;
+    width: 42px;
+    height: 42px;
+    border: 2px solid #9333ea;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(76, 29, 149, 0.25);
+}
+
+/* COURSE CONTENT */
+
+.course-content {
+    padding: 21px;
+}
+
+.course-content h2 {
+    font-size: 19px;
+    font-weight: 800;
+    color: #4c1d95;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.course-content p {
+    color: #6b21a8;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* LOADING */
+
+.loading {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 80px;
+    gap: 15px;
+    color: #7e22ce;
+}
+
+.spinner {
+    width: 45px;
+    height: 45px;
+    border: 5px solid #e9d5ff;
+    border-top: 5px solid #7e22ce;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* NO COURSES */
+
+.no-courses {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+    color: #4c1d95;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .heading h1 {
+        font-size: 26px;
+    }
+
+    .filter-container {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 9px 14px;
+    }
+}

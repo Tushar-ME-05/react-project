@@ -1,0 +1,265 @@
+{
+  "personal": {
+    "name": "Tushar Meshram",
+    "firstName": "Tushar",
+    "titles": [
+      "Full Stack Developer",
+      "MERN Stack Developer",
+      "Java Full Stack Developer",
+      "Technology Enthusiast"
+    ],
+    "greeting": "Hello Recruiters! I'm Tushar Meshram.",
+    "introduction": [
+      "I'm a passionate Full Stack Developer with a Bachelor of Technology degree in Electronics and Telecommunication Engineering from G H Raisoni College of Engineering.",
+      "I work with the MERN stack and have hands-on experience with Java Full Stack Development. I enjoy building practical applications, exploring new technologies, solving problems, and continuously improving my development skills.",
+      "I also have professional exposure to cybersecurity through my experience at Magma Technology.",
+      "My goal is to build scalable, useful, and impactful software solutions."
+    ],
+    "hometown": "Chandrapur, Maharashtra, India"
+  },
+  "contact": {
+    "email": "add-your-email@example.com",
+    "phone": "8421859791",
+    "linkedin": "https://www.linkedin.com/in/tushar-meshram-85a111379",
+    "github": "https://github.com/Tushar-ME-05",
+    "resumeUrl": "",
+    "formEndpoint": ""
+  },
+  "education": [
+    {
+      "degree": "Bachelor of Technology (B.Tech)",
+      "branch": "Electronics and Telecommunication Engineering",
+      "college": "G H Raisoni College of Engineering, Nagpur",
+      "graduation": 2026
+    }
+  ],
+  "skills": [
+    {
+      "category": "Frontend",
+      "color": "#5be7ff",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Next.js",
+        "Bootstrap",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "category": "Backend",
+      "color": "#7dffa8",
+      "items": [
+        "Java",
+        "Node.js",
+        "Express.js",
+        "Spring Boot",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Database",
+      "color": "#ffc25b",
+      "items": [
+        "MongoDB",
+        "MySQL",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "category": "Programming",
+      "color": "#ff7ac8",
+      "items": [
+        "C",
+        "C++",
+        "Java",
+        "JavaScript",
+        "Python"
+      ]
+    },
+    {
+      "category": "Cloud & Developer Tools",
+      "color": "#a996ff",
+      "items": [
+        "AWS",
+        "Git",
+        "GitHub",
+        "Postman",
+        "VS Code",
+        "IntelliJ IDEA"
+      ]
+    },
+    {
+      "category": "Other Interests",
+      "color": "#ff8f6b",
+      "items": [
+        "Cybersecurity",
+        "AI and Machine Learning",
+        "Software Engineering",
+        "Cloud Computing"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "company": "Magma Technology",
+      "role": "Cybersecurity Analyst",
+      "duration": "4 Months",
+      "theme": "security"
+    },
+    {
+      "company": "Kalavti Technology",
+      "role": "Full Stack Developer Intern",
+      "duration": "",
+      "theme": "code"
+    }
+  ],
+  "projects": [
+    {
+      "id": "cms",
+      "title": "Content Management System (CMS)",
+      "description": "A full-stack Content Management System with an admin dashboard for managing website content.",
+      "features": [
+        "Admin dashboard",
+        "Content creation and editing",
+        "Delete and update content",
+        "Category management",
+        "Image upload",
+        "Draft and publish management",
+        "Authentication and authorization",
+        "REST API integration"
+      ],
+      "technologies": [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST APIs",
+        "JWT"
+      ],
+      "github": "",
+      "demo": ""
+    },
+    {
+      "id": "attendance",
+      "title": "Employee Attendance and Screen Time Management System",
+      "description": "An employee management system focused on attendance tracking and screen time monitoring.",
+      "features": [
+        "Attendance tracking",
+        "Screen time monitoring"
+      ],
+      "technologies": [],
+      "github": "",
+      "demo": ""
+    },
+    {
+      "id": "codeinsight",
+      "title": "CodeInsight",
+      "description": "A developer tool. Open the live demo to try it, or browse the repository on GitHub.",
+      "features": [],
+      "technologies": [],
+      "github": "https://github.com/Tushar-ME-05/react-project.git",
+      "demo": "https://code-insight-seven.vercel.app/"
+    }
+  ],
+  "miniProjects": [
+    {
+      "title": "City Tours",
+      "description": "Browse tour cards, expand each description with Read More, remove the ones you are not interested in, and refresh the list.",
+      "technologies": [
+        "React.js",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "github": "https://github.com/Tushar-ME-05/react-project/tree/main/react-cart-app/city-cart",
+      "demo": ""
+    },
+    {
+      "title": "Course Explorer",
+      "description": "Fetches top courses from an API, filters them by category, and lets you like courses with toast notifications.",
+      "technologies": [
+        "React.js",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "github": "https://github.com/Tushar-ME-05/react-project/tree/main/react-course-app/my-courses",
+      "demo": ""
+    },
+    {
+      "title": "Counter",
+      "description": "Increment, decrement and reset a count: a compact exercise in React state.",
+      "technologies": [
+        "React.js",
+        "Tailwind CSS",
+        "Vite"
+      ],
+      "github": "https://github.com/Tushar-ME-05/react-project/tree/main/react-counter-app/my-app",
+      "demo": ""
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Smart India Hackathon",
+      "detail": "Participated in Smart India Hackathon (SIH).",
+      "tag": "Participant",
+      "icon": "trophy",
+      "color": "#ffb347"
+    },
+    {
+      "title": "AI & ML Hackathon",
+      "detail": "Participated in an Artificial Intelligence and Machine Learning Hackathon.",
+      "tag": "Participant",
+      "icon": "brain",
+      "color": "#a996ff"
+    },
+    {
+      "title": "Ruby on Rails Conference",
+      "detail": "Attended a technical conference on Ruby on Rails.",
+      "tag": "Attendee",
+      "icon": "gem",
+      "color": "#ff6b6b"
+    },
+    {
+      "title": "Full Stack Web Development",
+      "detail": "Completed Full Stack Web Development training.",
+      "tag": "Training completed",
+      "icon": "cap",
+      "color": "#5be7ff"
+    },
+    {
+      "title": "Developer Internship",
+      "detail": "Full Stack Developer internship experience.",
+      "tag": "Experience",
+      "icon": "code",
+      "color": "#7dffa8"
+    }
+  ],
+  "hobbies": [
+    {
+      "id": "guitar",
+      "title": "Guitar",
+      "line": "Six strings and a different kind of logic. Tap the guitar to strum."
+    },
+    {
+      "id": "cricket",
+      "title": "Cricket",
+      "line": "Floodlights on, ball in the air."
+    },
+    {
+      "id": "chess",
+      "title": "Chess",
+      "line": "Watch the opening play out, or select a piece and make your own move."
+    },
+    {
+      "id": "music",
+      "title": "Music",
+      "line": "Waveforms and equalizers."
+    },
+    {
+      "id": "learning",
+      "title": "Learning Technology",
+      "line": "Always something new on the workstation."
+    }
+  ]
+}
